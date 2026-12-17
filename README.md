@@ -44,7 +44,7 @@ npx skills add asoatlas/aso-skills
 
 ```
 /plugin marketplace add asoatlas/aso-skills
-/plugin install aso-skills@asoatlas-skills
+/plugin install aso-atlas-skills@asoatlas-skills
 /plugin install aso-atlas@asoatlas-skills
 ```
 
