@@ -1,0 +1,25 @@
+{
+  "name": "asoatlas-skills",
+  "owner": {
+    "name": "ASO Atlas",
+    "email": "support@asoatlas.com"
+  },
+  "metadata": {
+    "description": "ASO skills by ASO Atlas, and the ASO Atlas MCP server they read their data from."
+  },
+  "plugins": [
+    {
+      "name": "aso-skills",
+      "source": "./",
+      "description": "Ten App Store and Google Play optimization skills built on ASO Atlas data."
+    },
+    {
+      "name": "aso-atlas",
+      "source": {
+        "source": "github",
+        "repo": "asoatlas/mcp"
+      },
+      "description": "The ASO Atlas MCP server (hosted, OAuth) the skills read their data from."
+    }
+  ]
+}
