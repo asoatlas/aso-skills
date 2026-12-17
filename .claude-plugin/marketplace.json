@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "aso-atlas-skills",
+      "name": "app-store-optimization",
       "source": "./",
       "description": "Ten App Store and Google Play optimization skills built on ASO Atlas data."
     },

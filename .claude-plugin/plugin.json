@@ -1,16 +1,24 @@
 {
-  "name": "aso-atlas-skills",
+  "name": "app-store-optimization",
   "displayName": "ASO Atlas Skills",
   "version": "1.0.0",
   "description": "App Store and Google Play optimization skills built on real data: keyword research with Apple-reported popularity, metadata, audits, competitor gaps, weekly rank reviews, localization, store performance, onboarding funnels and pre-launch setup. Uses the ASO Atlas MCP server.",
   "author": {
-    "name": "ASO Atlas",
+    "name": "Karol Labuda",
     "email": "support@asoatlas.com",
     "url": "https://asoatlas.com"
   },
   "homepage": "https://github.com/asoatlas/aso-skills",
   "repository": "https://github.com/asoatlas/aso-skills",
   "license": "MIT",
-  "keywords": ["aso", "app-store-optimization", "app-store", "google-play", "keyword-research", "skills", "mcp"],
+  "keywords": [
+    "aso",
+    "app-store-optimization",
+    "app-store",
+    "google-play",
+    "keyword-research",
+    "skills",
+    "mcp"
+  ],
   "skills": "./skills"
 }
