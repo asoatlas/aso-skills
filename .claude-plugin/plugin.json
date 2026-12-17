@@ -20,5 +20,9 @@
     "skills",
     "mcp"
   ],
-  "skills": "./skills"
+  "skills": "./skills",
+  "privacyPolicyUrl": "https://asoatlas.com/privacy",
+  "termsOfServiceUrl": "https://asoatlas.com/terms",
+  "supportUrl": "https://github.com/asoatlas/aso-skills/issues",
+  "documentationUrl": "https://asoatlas.com/docs/connect-your-ai"
 }
